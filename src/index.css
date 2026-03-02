@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- FONT DEFINITIONS --- */
+@font-face { font-family: 'Effra'; src: url('./assets/fonts/Effra-Thin.ttf'); font-weight: 100; }
+@font-face { font-family: 'Effra'; src: url('./assets/fonts/Effra-Light.ttf'); font-weight: 300; }
+@font-face { font-family: 'Effra'; src: url('./assets/fonts/Effra-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'Effra'; src: url('./assets/fonts/Effra-Medium.ttf'); font-weight: 500; }
+@font-face { font-family: 'Effra'; src: url('./assets/fonts/Effra-Bold.ttf'); font-weight: 700; }
+@font-face { font-family: 'Effra'; src: url('./assets/fonts/Effra-ExtraBold.ttf'); font-weight: 800; }
+
+body {
+  font-family: 'Effra', sans-serif;
+  @apply bg-slate-50 text-slate-900;
+  /* Hide scrollbar for cleaner look */
+  scrollbar-width: none; 
+}
+body::-webkit-scrollbar { 
+  display: none; 
+}
